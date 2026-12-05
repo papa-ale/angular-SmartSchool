@@ -1,0 +1,35 @@
+<div class="border border-primary rounded-2 m-2 p-4 bg-primary-300">
+    <div class="border-bottom border-primary h2 mb-3">{{etudiant.prenom}} {{etudiant.nom}} </div>
+    <!-- Ajouter une condition -->
+    @if (etudiant.photoProfil){
+    <img src="/pp/{{etudiant.photoProfil}}" class="rounded-circle border border-primary" style="width: 150px;" alt="">
+    } @else {
+    <i class="defaultPP"></i>
+    }
+    <div>
+        <div>
+            <span class="detailsLabel"> Prenom : </span>
+            <span class="detailsValue">{{etudiant.prenom}}</span>
+        </div>
+        <div>
+            <span class="detailsLabel"> Nom : </span>
+            <span class="detailsValue">{{etudiant.nom}}</span>
+        </div>
+        @if (showDetails) {
+            <div>
+                <span class="detailsLabel"> Email : </span>
+                <span class="detailsValue">{{etudiant.email}}</span>
+            </div>
+            <div>
+                <span class="detailsLabel"> Tel : </span>
+                <span class="detailsValue">{{etudiant.tel}}</span>
+            </div>
+            <div>
+                <span class="detailsLabel"> Adresse : </span>
+                <span class="detailsValue">{{etudiant.adresse}}</span>
+            </div>
+        }
+    </div>
+
+
+</div>

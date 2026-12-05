@@ -1,0 +1,8 @@
+<div>
+    <h2>Liste des plats :</h2>
+    <div>
+        @for(p of plats; track p.nom_plat) {
+            <app-details-plats [plat]=p ></app-details-plats>
+        }
+    </div>
+</div>

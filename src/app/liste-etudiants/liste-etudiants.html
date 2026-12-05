@@ -1,0 +1,8 @@
+<div>
+    <div>Liste des étudiants :</div>
+    <div>
+        @for (e of etudiants; track e.id) {
+            <app-details-etudiant [etudiant]=e [showDetails]="true"></app-details-etudiant>
+        }
+    </div>
+</div>

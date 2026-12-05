@@ -1,1 +1,34 @@
-/* You can add global styles to this file, and also import other style files */
+@import "app/smartSchoolVariables";
+@import "../node_modules/bootstrap/scss/bootstrap.scss";
+@import "../node_modules/bootstrap-icons/font/bootstrap-icons.scss";
+
+
+body {
+    padding: 20px;
+}
+
+.bg-primary-100 {
+    background-color: $primary100;
+}
+
+.bg-primary-200 {
+    background-color: $primary200;
+}
+
+.bg-primary-300 {
+    background-color: $primary300;
+}
+
+
+.defaultPP {
+    @extend .bi;
+    @extend .bi-person-circle;
+    @extend .text-primary;
+
+    font-size: 150px
+}
+
+.detailsLabel {
+    @extend .text-primary;
+    font-weight: bold;
+}
