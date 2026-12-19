@@ -18,6 +18,12 @@ export class DetailsEtudiant {
   }
 
   @Input()
+  paire: boolean = false;
+
+  @Input()
+  index?: number;
+
+  @Input()
   showDetails:boolean =true;
 
 }

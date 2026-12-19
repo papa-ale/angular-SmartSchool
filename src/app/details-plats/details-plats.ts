@@ -7,7 +7,7 @@ import { Plat } from '../../smart_school_models';
   styleUrl: './details-plats.scss',
   templateUrl: './details-plats.html',
 })
-export class DetailsPlats {
+export class DetailsPlats { 
 
   @Input()
   plat: Plat = {

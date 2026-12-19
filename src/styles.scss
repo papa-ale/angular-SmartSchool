@@ -19,6 +19,10 @@ body {
     background-color: $primary300;
 }
 
+.bg-primary-400 {
+    background-color: $primary400;
+}
+
 
 .defaultPP {
     @extend .bi;
@@ -32,3 +36,16 @@ body {
     @extend .text-primary;
     font-weight: bold;
 }
+
+.btn-details {
+    @extend .btn;
+    @extend .border;
+    @extend .bg-primary;
+    @extend .text-white;
+    @extend .mt-4;
+&:hover {
+    @extend .text-warning ;
+}
+
+}
+
